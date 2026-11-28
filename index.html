@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore countries, flags, capitals and information around the world.">
+    <title>Country Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container navbar-content">
+            <a href="#" class="logo">
+                <span class="logo-icon">🌍</span>
+                Country Explorer
+            </a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#countries">Countries</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <h1>Explore the World</h1>
+                <p>
+                    Discover countries, flags, capitals and
+                    information from around the world.
+                </p>
+            </div>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="search-section">
+            <div class="container">
+                <div class="search-controls">
+
+                    <div class="search-box">
+                        <span>🔍</span>
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Search country by name..."
+                        >
+                    </div>
+
+                    <div class="filter-box">
+                        <select id="regionFilter">
+                            <option value="all">All Regions</option>
+                            <option value="Africa">Africa</option>
+                            <option value="Americas">Americas</option>
+                            <option value="Asia">Asia</option>
+                            <option value="Europe">Europe</option>
+                            <option value="Oceania">Oceania</option>
+                        </select>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Countries Section -->
+        <section class="countries-section" id="countries">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>All Countries</h2>
+                        <p>Explore countries around the world.</p>
+                    </div>
+
+                    <span id="countryCount">8 Countries</span>
+                </div>
+
+                <!-- Country Cards -->
+                <div class="country-grid" id="countryGrid">
+                    <!-- Cards will be displayed by JavaScript -->
+                </div>
+
+                <!-- No Results -->
+                <div class="no-results" id="noResults" hidden>
+                    <h3>No Countries Found</h3>
+                    <p>Try another country name or select a different region.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Country Details Modal -->
+    <div class="modal" id="countryModal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true"
+             aria-labelledby="modalCountryName">
+
+            <button class="close-btn" id="closeModal"
+                    aria-label="Close modal">&times;</button>
+
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Country Explorer. All rights reserved.</p>
+            <p>Country information powered by REST Countries API.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
